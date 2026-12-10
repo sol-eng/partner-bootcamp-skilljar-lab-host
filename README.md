@@ -32,7 +32,7 @@ One ZIP per lab, each containing a single self-contained `index.html` at the arc
 | `workbench_install_lab_03.zip` | Workbench Install Lab 3: Containers (Optional) | 370 |
 | `workbench_admin_messages.zip` | Workbench Install Lab 4: Admin API Homepage Messages (Optional) (Experimental) | 380 |
 | `workbench_session_env.zip` | Workbench Install Lab 5: Session Environment Variables & Encrypted Secrets (Optional) (Experimental) | 390 |
-| `workbench_positron_enforced_settings.zip` | Workbench Install Lab 6: Enforcing Positron Pro Settings (Optional) (Experimental) | 395 |
+| `workbench_positron_enforced_settings.zip` | Workbench Install Lab 6: Enforcing Positron Pro and VS Code Settings (Optional) (Experimental) | 395 |
 | `connect_install_lab_01.zip` | Connect Install Lab 1: Install & HTTPS | 450 |
 | `connect_install_lab_02.zip` | Connect Install Lab 2: Auth, Publishing & OAuth | 460 |
 | `connect_install_lab_03.zip` | Connect Install Lab 3: Metrics & OpenTelemetry | 470 |
